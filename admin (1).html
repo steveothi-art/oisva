@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Administration — OISVA-CENEB</title>
+<style>
+:root{--b:#1e4fa3;--bl:#e8f0fb;--t:#111;--g:#d5dbe5}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:#fff;color:var(--t)}
+header{background:var(--b);color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+header h1{font-size:1.1rem;margin:0}
+main{max-width:1100px;margin:20px auto;padding:0 16px}
+.box{max-width:380px;margin:60px auto;border:1px solid var(--g);border-radius:10px;padding:24px}
+label{display:block;margin:12px 0 4px;font-weight:600}
+input{width:100%;padding:10px;border:1px solid var(--g);border-radius:6px;font-size:1rem}
+button{background:var(--b);color:#fff;border:0;border-radius:6px;padding:9px 14px;font-size:.95rem;cursor:pointer}
+button.alt{background:#fff;color:var(--b);border:1px solid var(--b)}
+header button{background:#fff;color:var(--b)}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.bar .count{margin-left:auto;color:#555}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{border-bottom:1px solid var(--g);padding:10px 8px;text-align:left;vertical-align:top}
+th{background:var(--bl)}
+tr.new td{font-weight:600;background:#f6faff}
+td.msg{max-width:340px;white-space:pre-wrap;word-break:break-word}
+.err{color:#b71c1c;margin-top:10px}
+.hidden{display:none}
+.wrap{overflow-x:auto}
+</style>
+</head>
+<body>
+<header>
+  <h1>OISVA-CENEB · Messages reçus</h1>
+  <button id="logout" class="hidden">Se déconnecter</button>
+</header>
+
+<div id="login" class="box">
+  <h2 style="margin-top:0">Connexion</h2>
+  <form id="loginForm">
+    <label for="email">E-mail</label>
+    <input id="email" type="email" autocomplete="username" required>
+    <label for="pwd">Mot de passe</label>
+    <input id="pwd" type="password" autocomplete="current-password" required>
+    <p style="margin-top:16px"><button type="submit">Se connecter</button></p>
+    <p id="loginErr" class="err" role="alert"></p>
+  </form>
+</div>
+
+<main id="panel" class="hidden">
+  <div class="bar">
+    <button id="fAll">Tous</button>
+    <button id="fNew" class="alt">Non lus</button>
+    <button id="refresh" class="alt">Actualiser</button>
+    <button id="csv" class="alt">Exporter CSV</button>
+    <span class="count" id="count"></span>
+  </div>
+  <div class="wrap">
+    <table>
+      <thead><tr><th>Date</th><th>Nom</th><th>Téléphone</th><th>E-mail</th><th>Demande</th><th>Message</th><th>Statut</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <p id="empty" class="hidden">Aucun message pour le moment.</p>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="admin.js"></script>
+</body>
+</html>

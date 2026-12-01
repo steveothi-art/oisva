@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123b57">
+  <meta name="description" content="Découvrez en images les actions, campagnes et événements d’OISVA-CENEB.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Galerie | OISVA-CENEB">
+  <meta property="og:description" content="Découvrez en images les actions, campagnes et événements d’OISVA-CENEB.">
+  <title>Galerie | OISVA-CENEB</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="topline"><div class="container topline-inner"><div class="topline-links"></div></div></div>
+  
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="OISVA-CENEB, accueil">
+        <img src="logo.png" alt="Logo de l’OISVA">
+        <span class="brand-copy">
+          <strong>OISVA</strong>
+          <small>Organisation Internationale <br> pour la Sauvegarde des Valeurs Africaines</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="apropos.html">À propos</a>
+       
+        <a href="galerie.html">Galerie</a>
+        <a href="evenements.html">Événements</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-cta" href="contact.html#formulaire">Nous aider <span aria-hidden="true">↗</span></a>
+      </nav>
+
+      <!-- Bouton de langue : propose toujours l'autre langue -->
+        <button class="lang-switch" type="button" data-lang-switch aria-label="Switch the site to English" title="Switch the site to English">
+          <span aria-hidden="true">🌐</span>
+          <span class="lang-label">EN</span>
+        </button>
+    </div>
+
+  </header>
+
+  <main id="contenu">
+
+  <section class="page-hero hero-slider" data-hero-slider aria-label="Nos actions en images">
+
+  <!-- Images de fond : ajoute ou retire des .hero-slide à volonté -->
+  <div class="hero-slides" aria-hidden="true">
+    <div class="hero-slide" style="background-image: url('tbleD.jpeg');"></div>
+    <div class="hero-slide" style="background-image: url('mercioisva.jpeg');"></div>
+    <div class="hero-slide" style="background-image: url('noelKoumassi.jpeg');"></div>
+    <div class="hero-slide" style="background-image: url('depsitage.jpeg');"></div>
+    <div class="hero-slide" style="background-image: url('femmeskdo.jpeg');"></div>
+    <div class="hero-slide" style="background-image: url('WhatsApp Image 2026-11-15 at 14.20.36 (2).jpeg');"></div>
+    <div class="hero-slide" style="background-image: url('elevebouaké.jpeg');"></div>
+  </div>
+
+  <div class="container hero-slider-content">
+    <span class="eyebrow">Nos actions en images</span>
+    <h1>La <em>galerie</em></h1>
+    <p>Des images pour raconter les rencontres, les initiatives et les moments de solidarité.</p>
+    <nav class="breadcrumbs" aria-label="Fil d’Ariane">
+      <a href="index.html">Accueil</a><span aria-hidden="true">›</span>
+      <span aria-current="page">Galerie</span>
+    </nav>
+  </div>
+
+  <!-- Les points de navigation sont créés automatiquement par le JavaScript -->
+  <div class="hero-dots"></div>
+</section>
+
+  <section class="section">
+    <div class="container">
+      <div class="gallery-intro">
+        <div>
+          <span class="eyebrow">Souvenirs & terrain</span>
+          <h2>Des actions qui rapprochent.</h2>
+        </div>
+        <p>Les visuels actuellement affichés sont des illustrations temporaires. Ils seront remplacés par les photos et vidéos officielles fournies et autorisées par l’organisation.</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="Filtrer la galerie">
+        <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Tout voir</button>
+        <button class="filter-button" type="button" data-filter="nutrition" aria-pressed="false">Nutrition</button>
+        <button class="filter-button" type="button" data-filter="depistage" aria-pressed="false">Dépistage</button>
+        <button class="filter-button" type="button" data-filter="communaute" aria-pressed="false">Communauté</button>
+        <button class="filter-button" type="button" data-filter="solidarite" aria-pressed="false">Solidarité</button>
+      </div>
+
+      <div class="gallery-grid">
+
+        <button class="gallery-item" type="button" data-category="depistage"
+                data-title="Prévention et dépistage" data-images="depsitage.jpeg, tbleD.jpeg, oisva2.jpeg,  ">
+          <img src="depsitage.jpeg" alt="Dépistage du diabète" loading="lazy">
+          <span class="gallery-caption"><strong>Prévention et dépistage</strong><small>Dépistage</small></span>
+        </button>
+
+        <button class="gallery-item" type="button" data-category="nutrition"
+                data-title="Éducation nutritionnelle" data-images="saladeavocat.jpeg, saladebeterave.jpeg, repartequilibre.jpeg, avocat.jpeg, ">
+          <img src="eatlegume.jpeg" alt="Éducation nutritionnelle" loading="lazy">
+          <span class="gallery-caption"><strong>Éducation nutritionnelle</strong><small>Nutrition</small></span>
+        </button>
+
+        <button class="gallery-item" type="button" data-category="solidarite"
+                data-title="Solidarité envers les enfants" data-images="mercioisva.jpeg, attecole.jpeg, mercioisva.jpeg, oisvaoyye.jpeg">
+          <img src="mercioisva.jpeg" alt="Solidarité envers les enfants" loading="lazy">
+          <span class="gallery-caption"><strong>Solidarité envers les enfants</strong><small>Solidarité</small></span>
+        </button>
+
+        <figure class="gallery-video" data-category="communaute">
+          <video controls playsinline preload="metadata" poster="logo.png">
+            <source src="oisva16.mp4" type="video/mp4">
+            Votre navigateur ne peut pas lire cette vidéo.
+          </video>
+          <figcaption>
+            <strong>Campagne de dépistage en vidéo</strong>
+            <small>Communauté</small>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-video" data-category="communaute">
+          <video controls playsinline preload="metadata" poster="logo.png">
+            <source src="deo1.mp4" type="video/mp4">
+          </video>
+          <figcaption>
+            <strong>Campagne de dépistage en vidéo</strong>
+            <small>Communauté</small>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-video" data-category="communaute">
+          <video controls playsinline preload="metadata" poster="logo.png">
+            <source src="deo2.mp4" type="video/mp4">
+          </video>
+          <figcaption>
+            <strong>Campagne de dépistage en vidéo</strong>
+            <small>Communauté</small>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-video" data-category="communaute">
+          <video controls playsinline preload="metadata" poster="logo.png">
+            <source src="deo3.mp4" type="video/mp4">
+          </video>
+          <figcaption>
+            <strong>Campagne de dépistage en vidéo</strong>
+            <small>Communauté</small>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-video" data-category="communaute">
+          <video controls playsinline preload="metadata" poster="logo.png">
+            <source src="deo4.mp4" type="video/mp4">
+          </video>
+          <figcaption>
+            <strong>Campagne de dépistage en vidéo</strong>
+            <small>Communauté</small>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-video" data-category="communaute">
+          <video controls playsinline preload="metadata" poster="logo.png">
+            <source src="deo5.mp4" type="video/mp4">
+          </video>
+          <figcaption>
+            <strong>Campagne de dépistage en vidéo</strong>
+            <small>Communauté</small>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-video" data-category="communaute">
+          <video controls playsinline preload="metadata" poster="logo.png">
+            <source src="deo6.mp4" type="video/mp4">
+          </video>
+          <figcaption>
+            <strong>Campagne de dépistage en vidéo</strong>
+            <small>Communauté</small>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-video" data-category="communaute">
+          <video controls playsinline preload="metadata" poster="logo.png">
+            <source src="deo8.mp4" type="video/mp4">
+          </video>
+          <figcaption>
+            <strong>Campagne de dépistage en vidéo</strong>
+            <small>Communauté</small>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-video" data-category="communaute">
+          <video controls playsinline preload="metadata" poster="logo.png">
+            <source src="deo9.mp4" type="video/mp4">
+          </video>
+          <figcaption>
+            <strong>Campagne de dépistage en vidéo</strong>
+            <small>Communauté</small>
+          </figcaption>
+        </figure>
+
+       
+
+        <figure class="gallery-video" data-category="communaute">
+          <video controls playsinline preload="metadata" poster="logo.png">
+            <source src="deo11.mp4" type="video/mp4">
+          </video>
+          <figcaption>
+            <strong>Campagne de dépistage en vidéo</strong>
+            <small>Communauté</small>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-video" data-category="communaute">
+          <video controls playsinline preload="metadata" poster="logo.png">
+            <source src="deo12.mp4" type="video/mp4">
+          </video>
+          <figcaption>
+            <strong>Campagne de dépistage en vidéo</strong>
+            <small>Communauté</small>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-video" data-category="communaute">
+          <video controls playsinline preload="metadata" poster="logo.png">
+            <source src="deo13.mp4" type="video/mp4">
+          </video>
+          <figcaption>
+            <strong>Campagne de dépistage en vidéo</strong>
+            <small>Communauté</small>
+          </figcaption>
+        </figure>
+      </div>
+
+      
+      <div class="gallery-empty" hidden>Aucun visuel dans cette catégorie pour le moment.</div>
+    </div>
+
+  </section>
+
+  <dialog class="lightbox" aria-label="Agrandissement de l'image">
+    <button class="lightbox-close" type="button" aria-label="Fermer">×</button>
+
+    <div class="lightbox-stage">
+      <button class="lightbox-nav lightbox-prev" type="button" aria-label="Image précédente">&#8249;</button>
+      <img src="" alt="photo">
+      <button class="lightbox-nav lightbox-next" type="button" aria-label="Image suivante">&#8250;</button>
+    </div>
+
+    <div class="lightbox-thumbs" hidden></div>
+
+    <div class="lightbox-info">
+      <p class="lightbox-title"></p>
+      <span class="lightbox-count" aria-live="polite"></span>
+    </div>
+    
+  </dialog>
+
+  </main>
+
+ <footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-about">
+      <a class="brand brand-light" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          
+        </span>
+        <span class="brand-copy">
+          <strong>OISVA</strong>
+          <small>Organisation Internationnal pour la Sauvegarde des Valeurs Africaines</small>
+        </span>
+      </a>
+
+      <p class="footer-motto">« Nul ne doit être en bonne santé tous seul »</p>
+    </div>
+    <div>
+      <h3>Explorer</h3>
+      <a href="apropos.html">Notre organisation</a>
+      <a href="services.html">Nos services</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="evenements.html">Événements</a>
+    </div>
+    <div>
+      <h3>Nous contacter</h3>
+      <a href="tel:+2250503996243">+225 05 03 99 62 43</a>
+      <a href="mailto:ceneb@oisva.org">ceneb@oisva.org</a>
+      <span>Bouaké, Côte d’Ivoire</span>
+      <a href="contact.html">Écrire à l’équipe</a>
+    </div>
+    <div class="footer-action">
+      <h3>Agir avec nous</h3>
+      <p>Un peu de temps, une compétence ou un don peut contribuer à faire avancer une action.</p>
+      <a class="button button-gold" href="contact.html#formulaire">Proposer mon aide <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+ <span>© <span data-year></span> OISVA-CENEB. Tous droits réservés.</span>
+
+  
+  </div>
+</footer>
+  <script src="main.js" defer></script>
+  <script src="lang.js?v=3" defer></script>
+</body>
+</html>
